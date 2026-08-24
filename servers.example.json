@@ -1,0 +1,20 @@
+[
+  {
+    "id": "de-frankfurt-1",
+    "name": "Frankfurt 1",
+    "location": "Germany",
+    "address": "ssh1.example.com",
+    "port": 22,
+    "dns": "1.1.1.1",
+    "mtu": 1500
+  },
+  {
+    "id": "nl-amsterdam-1",
+    "name": "Amsterdam 1",
+    "location": "Netherlands",
+    "address": "ssh2.example.com",
+    "port": 22,
+    "dns": "1.1.1.1",
+    "mtu": 1500
+  }
+]
